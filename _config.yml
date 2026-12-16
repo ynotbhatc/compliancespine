@@ -1,0 +1,6 @@
+title: Automating Security, Compliance and Governance
+description: From Standards to Signed Evidence with Policy as Code
+url: https://compliancespine.com
+markdown: kramdown
+permalink: pretty
+exclude: [README.md]

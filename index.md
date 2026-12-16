@@ -1,0 +1,43 @@
+---
+layout: default
+---
+
+# Automating Security, Compliance and Governance
+
+**From Standards to Signed Evidence with Policy as Code**
+
+By Tim Coulter and Claude (Anthropic).
+
+The book is being written. It will be free to read, and this site will carry the downloads when it is published.
+
+Each chapter has a permanent page here for updates, context and additions, so the book can stay current after it is printed.
+
+## Chapter pages
+
+- [Preface](/preface/)
+- [Chapter 1. One Short List: The Compliance Spine and the Problem It Answers](/ch01/)
+- [Chapter 2. The Tool Landscape: Coverage, Gaps and Why the Pieces Don't Fit](/ch02/)
+- [Chapter 3. Four Viewpoints on One Control: Fixers, Auditors, Budgeters, Executives](/ch03/)
+- [Chapter 4. The Spine for Security: Thousands of Rules, One Short List of Controls](/ch04/)
+- [Chapter 5. The Spine for Compliance: Assess Once, Report Many](/ch05/)
+- [Chapter 6. Align and Scope: From Obligations to Profiles and Baselines](/ch06/)
+- [Chapter 7. Know the Estate: Inventory, Facts and the Living Catalog](/ch07/)
+- [Chapter 8. Policy as Code Foundations: OPA and Rego for Compliance](/ch08/)
+- [Chapter 9. Collect Once, Evaluate Many: Keeping Policy Apart From Collection](/ch09/)
+- [Chapter 10. Building and Testing a Policy Library](/ch10/)
+- [Chapter 11. Assessing the Real Estate: Hosts, Kubernetes and One Cloud](/ch11/)
+- [Chapter 12. Approve and Remediate: Governed Fixes, Waivers and Exceptions](/ch12/)
+- [Chapter 13. Prove: Evidence and Attestation](/ch13/)
+- [Chapter 14. Before and After Deploy: Pre-Deploy Gates and Drift](/ch14/)
+- [Chapter 15. Risk by Reach and the Estate-Wide View](/ch15/)
+- [Chapter 16. From Reactive Patching to the Lowest Risk Surface](/ch16/)
+- [Chapter 17. Governing Automation and AI Agents](/ch17/)
+- [Chapter 18. Operating Model, Costs and SLAs](/ch18/)
+- [Chapter 19. Reporting to Auditors, Boards and Regulators](/ch19/)
+- [Chapter 20. An Adoption Roadmap: The First 90 Days to Year Two](/ch20/)
+- [Appendix A. Framework Quick Reference](/appendix-a/)
+- [Appendix B. Glossary](/appendix-b/)
+- [Appendix C. Lab and Tooling Setup](/appendix-c/)
+- [Appendix D. Ideas Published to Stay Free](/appendix-d/)
+
+[Changelog](/changelog/)
