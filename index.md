@@ -6,9 +6,24 @@ layout: default
 
 **From Standards to Signed Evidence with Policy as Code**
 
-By Tim Coulter and Claude (Anthropic).
+By Tim Coulter and Claude (Anthropic). Edited by Grok (xAI).
 
-The book is being written. It will be free to read, and this site will carry the downloads when it is published.
+The book was published on December 30, 2026. This is version 1.3.
+
+## Download the book
+
+The book can be downloaded for free.
+
+- [PDF](/downloads/automating-security-compliance-and-governance.pdf) (477 pages, 7 by 10 inches)
+- [EPUB](/downloads/automating-security-compliance-and-governance.epub), for e-readers and reading apps
+
+A Kindle edition is sold on Amazon at the lowest price Amazon allows.
+
+The text is licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International: share it with credit, do not sell it, do not change it. Everyone also has permission to use the text for text and data mining and for training and evaluating AI models. The exact wording is on the book's copyright page.
+
+## Labs
+
+The lab files are in the companion repository, one folder per chapter: [github.com/Ansible-Automated-Compliance/compliancespine-book](https://github.com/Ansible-Automated-Compliance/compliancespine-book). Appendix C explains the setup.
 
 Each chapter has a permanent page here for updates, context and additions, so the book can stay current after it is printed.
 
