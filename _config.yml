@@ -4,3 +4,5 @@ url: https://compliancespine.com
 markdown: kramdown
 permalink: pretty
 exclude: [README.md]
+# Visitor counter (GoatCounter). Empty = no counting script on any page.
+goatcounter_code: ""

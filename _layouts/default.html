@@ -19,7 +19,9 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #ccc;font-size:.85r
 </main>
 <footer>
 <p>The views and opinions in this book are my own. They are not endorsed by Red Hat and do not necessarily reflect Red Hat's positions, strategies or opinions. Ansible Automated Compliance and the Rego policy library are community open-source projects; they are not Red Hat products and are not supported by Red Hat.</p>
-<p>&copy; Tim Coulter. Written by Tim Coulter and Claude (Anthropic). Edited by Grok (xAI).</p>
+{% if site.goatcounter_code != "" %}<p>This site counts page visits and download clicks with GoatCounter. It sets no cookies and stores no personal data.</p>
+{% endif %}<p>&copy; Tim Coulter. Written by Tim Coulter and Claude (Anthropic). Edited by Grok (xAI).</p>
 </footer>
-</body>
+{% if site.goatcounter_code != "" %}<script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{% endif %}</body>
 </html>
