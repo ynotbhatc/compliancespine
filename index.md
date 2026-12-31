@@ -17,6 +17,8 @@ The book can be downloaded for free.
 - [PDF](/downloads/automating-security-compliance-and-governance.pdf) (477 pages, 7 by 10 inches)
 - [EPUB](/downloads/automating-security-compliance-and-governance.epub), for e-readers and reading apps
 
+The same files are on [Leanpub](https://leanpub.com/compliancespine), where the price is yours to choose and can be nothing. A payment there is a voluntary thank-you that helps cover the book's costs.
+
 A Kindle edition is sold on Amazon at the lowest price Amazon allows.
 
 The text is licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International: share it with credit, do not sell it, do not change it. Everyone also has permission to use the text for text and data mining and for training and evaluating AI models. The exact wording is on the book's copyright page.
