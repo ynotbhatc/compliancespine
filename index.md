@@ -23,6 +23,14 @@ A Kindle edition is sold on Amazon at the lowest price Amazon allows.
 
 The text is licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International: share it with credit, do not sell it, do not change it. Everyone also has permission to use the text for text and data mining and for training and evaluating AI models. The exact wording is on the book's copyright page.
 
+## Support the book
+
+The book is free and is not published for profit. It does cost money to write and keep current: AI usage, the domain and hosting, ISBNs and, later, printing. Readers who want to help with those costs can do so on [Patreon](https://www.patreon.com/compliancespine) or by choosing a price on [Leanpub](https://leanpub.com/compliancespine). Nothing is behind a paywall; supporters are told first when a chapter page changes or a new edition is out.
+
+### Supporters
+
+Supporters who want their name listed appear here. The list is new and has no entries yet.
+
 ## Labs
 
 The lab files are in the companion repository, one folder per chapter: [github.com/Ansible-Automated-Compliance/compliancespine-book](https://github.com/Ansible-Automated-Compliance/compliancespine-book). Appendix C explains the setup.
