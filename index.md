@@ -14,7 +14,7 @@ The book was published on December 30, 2026. This is version 1.3.
 
 The book can be downloaded for free.
 
-- [PDF](/downloads/automating-security-compliance-and-governance.pdf){: data-goatcounter-click="download-pdf" data-goatcounter-title="PDF download"} (477 pages, 7 by 10 inches)
+- [PDF](/downloads/automating-security-compliance-and-governance.pdf){: data-goatcounter-click="download-pdf" data-goatcounter-title="PDF download"} (the cover and 477 pages, 7 by 10 inches)
 - [EPUB](/downloads/automating-security-compliance-and-governance.epub){: data-goatcounter-click="download-epub" data-goatcounter-title="EPUB download"}, for e-readers and reading apps
 
 The same files are on [Leanpub](https://leanpub.com/compliancespine), where the price is yours to choose and can be nothing. A payment there is a voluntary thank-you that helps cover the book's costs.
