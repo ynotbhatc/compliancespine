@@ -103,7 +103,7 @@ For our own projects, the only tool you need is a free GitHub account.
 2. Say what you made and who it is for. Paste the text in, or attach the file.
 3. We reply within a week, and if it fits we add it with your name on it.
 
-If you would rather not use GitHub, send it as a message on [Patreon](https://www.patreon.com/compliancespine). A free follower account is enough.
+If you would rather not use GitHub, send it by e-mail to [info@compliancespine.com](mailto:info@compliancespine.com), or as a message on [Patreon](https://www.patreon.com/compliancespine).
 
 ## Three rules for non-code contributions
 
