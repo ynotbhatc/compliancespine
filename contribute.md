@@ -59,6 +59,25 @@ These are real, useful and open to anyone.
 14. Tell us which standard your industry needs that is not in the library.
 15. Find a broken link, a typing mistake or an out-of-date number, and report it.
 
+## Roles we are looking to fill
+
+One contribution is welcome. We are also looking for people to take a part of the work as their own. These are volunteer roles, an hour or two a week, with your name on this page.
+
+| Role | What you would own |
+|---|---|
+| Standards steward (one per standard) | Keeping one standard's checks true to its published text, and telling us when the standard changes |
+| Documentation lead | The guides: what is missing, what is out of date, and who is writing what |
+| Training lead | A learning path from first install to first audit, and the lessons along it |
+| Demo lead | The demos and their talk tracks: which exist, which are needed, which are broken |
+| Adoption lead | How people find the projects, what stops them, and how we measure whether they stayed |
+| Marketing and communications lead | How the work is described to people who have never heard of it |
+| Field lead | The questions buyers and auditors ask, and the answers that held up |
+| Business model lead | How a company could run this as a service or support it, and what it would cost |
+| Community host | Welcoming newcomers, running the regular check-in, and making sure nobody waits for a reply |
+| Reviewer | Reading other people's contributions, code or not, and replying within two working days |
+
+To ask for a role, [open an issue](https://github.com/Ansible-Automated-Compliance/aac/issues/new/choose) and say which one and why. We start with a trial month, so either side can change its mind.
+
 ## Where to contribute
 
 ### Our projects
