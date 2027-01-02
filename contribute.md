@@ -12,7 +12,7 @@ th{background:#f3f3f3;font-family:Helvetica,Arial,sans-serif}
 
 # Contribute
 
-**Open source, as the complete business.**
+**Open source for everyone. Not just the people who write code.**
 
 Open source has been almost only code. A project that people depend on needs more than that: someone to explain it, teach it, test it against the standard's own text, show it to a buyer, price the work of running it, and say where it fell short. That work is usually done in private, by whoever sells the result.
 
@@ -27,7 +27,7 @@ Find the row nearest to your job. Each suggestion is something you could finish 
 | An auditor or compliance analyst | Pick one control, compare our check with the wording of the standard, and tell us where they differ |
 | A security practitioner | Run one check against a system you manage and report what it said, right or wrong |
 | A system administrator or operator | Install from the guide and write down every step where you got stuck |
-| A developer | Take an issue marked "good first issue" and send a change |
+| A developer | Take an issue marked ["good first issue"](https://github.com/ynotbhatc/rego_policy_libraries/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) in the policy library and send a change |
 | A solution architect or sales engineer | Build or improve a demo, or write the talk track that goes with one |
 | In sales | Write down the ten questions buyers ask first, and the objection you hear most |
 | In marketing or communications | Rewrite one page so a newcomer understands it, or draw the diagram the page is missing |
@@ -74,7 +74,7 @@ One contribution is welcome. We are also looking for people to take a part of th
 | Field lead | The questions buyers and auditors ask, and the answers that held up |
 | Business model lead | How a company could run this as a service or support it, and what it would cost |
 | Community host | Welcoming newcomers, running the regular check-in, and making sure nobody waits for a reply |
-| Reviewer | Reading other people's contributions, code or not, and replying within two working days |
+| Reviewer | Reading other people's contributions, code or not, and replying within a week |
 
 To ask for a role, [open an issue](https://github.com/Ansible-Automated-Compliance/aac/issues/new/choose) and say which one and why. We start with a trial month, so either side can change its mind.
 
@@ -94,6 +94,32 @@ To ask for a role, [open an issue](https://github.com/Ansible-Automated-Complian
 | Repository | What it is |
 |---|---|
 | [sales.demos](https://github.com/ericcames/sales.demos) by Eric Ames | Sales demos built as code, each one runnable as a job template. The talk tracks are on its [documentation site](https://ericcames.github.io/sales.demos-docs/) |
+
+## How to send us something
+
+For our own projects, the only tool you need is a free GitHub account.
+
+1. Open an issue in the [AAC repository](https://github.com/Ansible-Automated-Compliance/aac/issues/new/choose) or the [policy library](https://github.com/ynotbhatc/rego_policy_libraries/issues/new/choose).
+2. Say what you made and who it is for. Paste the text in, or attach the file.
+3. We reply within a week, and if it fits we add it with your name on it.
+
+If you would rather not use GitHub, send it as a message on [Patreon](https://www.patreon.com/compliancespine). A free follower account is enough.
+
+## Three rules for non-code contributions
+
+- **Your own work.** Do not send material that belongs to your employer or a customer.
+- **No names.** Leave out customer names and anything confidential.
+- **Open like the code.** Writing, pictures and other non-code work are published under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/); code is under Apache 2.0. Sending us something means you agree to that.
+
+Everyone taking part is covered by the [code of conduct](https://github.com/Ansible-Automated-Compliance/aac/blob/main/CODE_OF_CONDUCT.md).
+
+## What you get
+
+Your name on the work, in public, with a date. For many people this is the first contribution they can point to.
+
+## Related projects in the field
+
+These are the projects we build on, and others that matter for automating security, compliance and governance. Each has its own rules for contributions. Read its contributing guide first.
 
 ### The policy engine and its tools
 
@@ -129,23 +155,3 @@ To ask for a role, [open an issue](https://github.com/Ansible-Automated-Complian
 | [cosign](https://github.com/sigstore/cosign) | Signing and verification for containers and other artifacts |
 | [CycloneDX](https://github.com/CycloneDX/specification) | The bill of materials standard, including the cryptographic bill of materials |
 | [liboqs](https://github.com/open-quantum-safe/liboqs) | A library of quantum-resistant algorithms |
-
-Each project has its own rules for contributions. Read its contributing guide first.
-
-## How to send us something
-
-For our own projects, the only tool you need is a free GitHub account.
-
-1. Open an issue in the [AAC repository](https://github.com/Ansible-Automated-Compliance/aac/issues/new/choose) or the [policy library](https://github.com/ynotbhatc/rego_policy_libraries/issues/new/choose).
-2. Say what you made and who it is for. Paste the text in, or attach the file.
-3. We reply, and if it fits we add it with your name on it.
-
-## Three rules for non-code contributions
-
-- **Your own work.** Do not send material that belongs to your employer or a customer.
-- **No names.** Leave out customer names and anything confidential.
-- **Open like the code.** What you send is published under an open license so others can use it.
-
-## What you get
-
-Your name on the work, in public, with a date. For many people this is the first contribution they can point to.
