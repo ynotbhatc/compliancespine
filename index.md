@@ -31,6 +31,10 @@ The book is free and is not published for profit. It does cost money to write an
 
 Supporters who want their name listed appear here. The list is new and has no entries yet.
 
+## Contribute
+
+Open source is more than code. The [contribute page](/contribute/) lists what you could do in your own role, technical or not, and the projects where the work is needed.
+
 ## Labs
 
 The lab files are in the companion repository, one folder per chapter: [github.com/Ansible-Automated-Compliance/compliancespine-book](https://github.com/Ansible-Automated-Compliance/compliancespine-book). Appendix C explains the setup.
